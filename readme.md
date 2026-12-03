@@ -4,7 +4,7 @@ A simple web form built with **HTML**, **CSS**, and **JavaScript** to collect HN
 
 ## Mentorship & Context
 
-This project was created as part of a mentoring session where **Anchimbom Denzel Kimbi** taught **Yuh Britney**, an **HND Level 2** student, how to build and validate a web form using foundational **HTML**, **CSS**, and **JavaScript**.
+This project was created as part of a mentoring session where **Anchimbom Denzel Kimbi** taught **Yuh Britney Bih**, an **HND Level 2** student, how to build and validate a web form using foundational **HTML**, **CSS**, and **JavaScript**.
 
 ## Project Structure
 
@@ -22,4 +22,4 @@ This project was created as part of a mentoring session where **Anchimbom Denzel
 ## How to Run
 
 1. Download or clone the repository files (`index.html`, `style.css`, and `script.js`) into the same folder.
-2. Open `index.html` in any web browser.
+2. Open `index.html` in any web browers.
